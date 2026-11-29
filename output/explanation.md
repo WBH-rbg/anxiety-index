@@ -1,19 +1,21 @@
 # Anxiety Index: week ending 2026-11-28
 
-**28 (Moderate)**, -14.2 vs last week, -34.9 vs four weeks ago. News concentration: 2th percentile (attention is spread out).
+**26 (Moderate)**, -14.9 vs last week, -36.7 vs four weeks ago. News concentration: 2th percentile (attention is spread out).
+
+**So far this week** (ending 2026-12-05, data through 2026-11-29): **18 (Low)**, -8.4 vs the completed week. Hottest: cost of living 60, political and institutional 51. Moving: jobs and financial security -19; geopolitical -15. Provisional: daily inputs use the trailing seven days, and the reading will move as the week's data arrive.
 
 ## Dimensions
 
 | Dimension | Reading | Band | Change on the week | Share of this week's anxiety |
 |---|---|---|---|---|
-| Cost of living | 63 | Elevated | -8 | 63% |
-| Jobs and financial security | 57 | Elevated | +8 | 19% |
-| Geopolitical | 63 | Elevated | -17 | 9% |
-| Political and institutional | 60 | Elevated | -5 | 6% |
-| Disasters, climate and health | 40 | Moderate | -1 | 2% |
+| Cost of living | 62 | Elevated | -9 | 63% |
+| Jobs and financial security | 55 | Elevated | +9 | 19% |
+| Geopolitical | 64 | Elevated | -16 | 9% |
+| Political and institutional | 58 | Elevated | -8 | 6% |
+| Disasters, climate and health | 41 | Moderate | +0 | 2% |
 | Public safety and unrest | 11 | Low | -1 | 1% |
 
-On the week, dimensions moved up on jobs and financial security (+8); down on geopolitical (-17), cost of living (-8), political and institutional (-5). The headline weights the hottest dimension most, so moves in the leading dimensions matter more than moves at the bottom of the table.
+On the week, dimensions moved up on jobs and financial security (+9); down on geopolitical (-16), cost of living (-9), political and institutional (-8). The headline weights the hottest dimension most, so moves in the leading dimensions matter more than moves at the bottom of the table.
 
 ## What changed since last week
 
@@ -21,27 +23,27 @@ The signals whose moves, times their weights, did most to change the reading. Re
 
 | Measure | Dimension | Lens | Now | Change | Weight |
 |---|---|---|---|---|---|
-| Initial unemployment claims (NSA, sum of states), 12-month change | Jobs and financial security | Conditions | high (+1.4) | +1.8 | 1.2 |
+| Initial unemployment claims (NSA, sum of states), 12-month change | Jobs and financial security | Conditions | high (+0.9) | +1.7 | 1.2 |
 | Expected inflation, next 12 months (median), level | Cost of living | Sentiment | very high (+1.6) | -1.4 | 1.0 |
 | Share of US event coverage: protests, attention vs. 3-year norm | Public safety and unrest | Attention | high (+0.8) | +1.4 | 1.0 |
-| News share: violence, protest, extremism, attention vs. 3-year norm | Public safety and unrest | Attention | very low (-1.4) | -0.5 | 1.5 |
 | News share: disasters, outbreaks, emergencies, attention vs. 3-year norm | Disasters, climate and health | Attention | normal (-0.1) | +0.5 | 1.5 |
+| News share: violence, protest, extremism, attention vs. 3-year norm | Public safety and unrest | Attention | very low (-1.3) | -0.5 | 1.5 |
+| Wikipedia views: Recession, attention vs. 3-year norm | Jobs and financial security | Attention | high (+0.8) | +1.0 | 0.7 |
 | Index of Consumer Sentiment, 13-week change | Jobs and financial security | Sentiment | normal (+0.0) | -1.1 | 0.5 |
-| News share: armed conflict, WMD, sanctions, terrorism (all English coverage), attention vs. 3-year norm | Geopolitical | Attention | high (+0.9) | -0.4 | 1.5 |
 | US regular gasoline retail price, % vs. 12-month average | Cost of living | Conditions | normal (-0.5) | -0.4 | 1.2 |
+| News share: armed conflict, WMD, sanctions, terrorism (all English coverage), attention vs. 3-year norm | Geopolitical | Attention | high (+0.9) | -0.3 | 1.5 |
+| News share: political crisis, scandal, shutdown, attention vs. 3-year norm | Political and institutional | Attention | normal (+0.2) | -0.3 | 1.5 |
 | Expected inflation, next 5 years (median), level | Cost of living | Sentiment | very high (+1.8) | -0.9 | 0.5 |
-| Wikipedia views: Recession, attention vs. 3-year norm | Jobs and financial security | Attention | normal (+0.5) | +0.6 | 0.7 |
-| News share: political crisis, scandal, shutdown, attention vs. 3-year norm | Political and institutional | Attention | normal (+0.3) | -0.3 | 1.5 |
-| News share: jobs, markets, rates, debt, attention vs. 3-year norm | Jobs and financial security | Attention | normal (-0.2) | -0.3 | 1.5 |
+| US Economic Policy Uncertainty, daily, vs. 5-year average | Political and institutional | Attention | high (+1.0) | -0.4 | 1.0 |
 
 ## Most elevated right now
 
 | Measure | Dimension | Lens | Reading |
 |---|---|---|---|
-| Policy uncertainty: trade policy, vs. 5-year average | Cost of living | Attention | extreme (+3.0) |
-| Wikipedia views: Measles, attention vs. 3-year norm | Disasters, climate and health | Attention | extreme (+3.0) |
 | Policy uncertainty: national security, vs. 5-year average | Geopolitical | Attention | extreme (+3.0) |
+| Wikipedia views: Measles, attention vs. 3-year norm | Disasters, climate and health | Attention | extreme (+3.0) |
 | SCE: perceived chance US unemployment will be higher in a year, level | Jobs and financial security | Sentiment | extreme (+2.9) |
+| Policy uncertainty: trade policy, vs. 5-year average | Cost of living | Attention | very high (+2.3) |
 | Global Supply Chain Pressure Index, level | Cost of living | Conditions | very high (+2.2) |
 | SCE: expected inflation, 1 year (median), level | Cost of living | Sentiment | very high (+2.0) |
 | Cboe VIX close, vs. 12-month average | Jobs and financial security | Sentiment | very high (+2.0) |
