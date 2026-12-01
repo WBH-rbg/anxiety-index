@@ -18,7 +18,7 @@
   warnings.warn(
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/google/cloud/bigquery/_pandas_helpers.py:486: FutureWarning: Loading pandas DataFrame into BigQuery will require pandas-gbq package version 0.26.1 or greater in the future. Tried to import pandas-gbq and got: No module named 'pandas_gbq'
   warnings.warn(
-inputs: 493,001 observations, 70,526 events, 135 catalog series
-latest: week 2026-11-28 score 26.0 (Moderate)
-nowcast: week ending 2026-12-05 through 2026-11-29: 17.6 (Low), -8.4 vs last week
+inputs: 493,151 observations, 70,534 events, 135 catalog series
+latest: week 2026-11-28 score 26.4 (Moderate)
+nowcast: week ending 2026-12-05 through 2026-12-01: 18.6 (Low), -7.8 vs last week
 BigQuery tables written
