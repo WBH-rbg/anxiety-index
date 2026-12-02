@@ -1,21 +1,21 @@
 # Anxiety Index: week ending 2026-11-28
 
-**26 (Moderate)**, -14.4 vs last week, -34.6 vs four weeks ago. News concentration: 2th percentile (attention is spread out).
+**27 (Moderate)**, -15.2 vs last week, -35.2 vs four weeks ago. News concentration: 2th percentile (attention is spread out).
 
-**So far this week** (ending 2026-12-05, data through 2026-12-01): **19 (Low)**, -7.8 vs the completed week. Hottest: cost of living 60, political and institutional 54. Moving: jobs and financial security -20; geopolitical -16. Provisional: daily inputs use the trailing seven days, and the reading will move as the week's data arrive.
+**So far this week** (ending 2026-12-05, data through 2026-12-02): **19 (Low)**, -8.0 vs the completed week. Hottest: political and institutional 60, cost of living 60. Moving: jobs and financial security -20; geopolitical -20. Provisional: daily inputs use the trailing seven days, and the reading will move as the week's data arrive.
 
 ## Dimensions
 
 | Dimension | Reading | Band | Change on the week | Share of this week's anxiety |
 |---|---|---|---|---|
-| Cost of living | 62 | Elevated | -9 | 63% |
-| Jobs and financial security | 57 | Elevated | +9 | 19% |
-| Geopolitical | 64 | Elevated | -16 | 9% |
-| Political and institutional | 59 | Elevated | -5 | 6% |
+| Cost of living | 62 | Elevated | -9 | 62% |
+| Jobs and financial security | 56 | Elevated | +9 | 19% |
+| Political and institutional | 65 | Elevated | -4 | 12% |
+| Geopolitical | 64 | Elevated | -15 | 5% |
 | Disasters, climate and health | 41 | Moderate | +1 | 2% |
 | Public safety and unrest | 3 | Low | -8 | 1% |
 
-On the week, dimensions moved up on jobs and financial security (+9); down on geopolitical (-16), cost of living (-9), public safety and unrest (-8), political and institutional (-5). The headline weights the hottest dimension most, so moves in the leading dimensions matter more than moves at the bottom of the table.
+On the week, dimensions moved up on jobs and financial security (+9); down on geopolitical (-15), cost of living (-9), public safety and unrest (-8), political and institutional (-4). The headline weights the hottest dimension most, so moves in the leading dimensions matter more than moves at the bottom of the table.
 
 ## What changed since last week
 
@@ -33,8 +33,8 @@ The signals whose moves, times their weights, did most to change the reading. Re
 | News share: armed conflict, WMD, sanctions, terrorism (all English coverage), attention vs. 3-year norm | Geopolitical | Attention | high (+0.9) | -0.3 | 1.5 |
 | News share: political crisis, scandal, shutdown, attention vs. 3-year norm | Political and institutional | Attention | normal (+0.2) | -0.3 | 1.5 |
 | Expected inflation, next 5 years (median), level | Cost of living | Sentiment | very high (+1.8) | -0.9 | 0.5 |
-| US Economic Policy Uncertainty, daily, vs. 5-year average | Political and institutional | Attention | high (+1.0) | -0.4 | 1.0 |
 | News share: jobs, markets, rates, debt, attention vs. 3-year norm | Jobs and financial security | Attention | normal (-0.3) | -0.3 | 1.5 |
+| News share: prices, inflation, fuel, housing costs, attention vs. 3-year norm | Cost of living | Attention | normal (+0.6) | -0.3 | 1.5 |
 
 ## Most elevated right now
 
@@ -42,6 +42,7 @@ The signals whose moves, times their weights, did most to change the reading. Re
 |---|---|---|---|
 | Policy uncertainty: national security, vs. 5-year average | Geopolitical | Attention | extreme (+3.0) |
 | Wikipedia views: Measles, attention vs. 3-year norm | Disasters, climate and health | Attention | extreme (+3.0) |
+| US Economic Policy Uncertainty, daily, vs. 5-year average | Political and institutional | Attention | extreme (+3.0) |
 | SCE: perceived chance US unemployment will be higher in a year, level | Jobs and financial security | Sentiment | extreme (+2.9) |
 | Policy uncertainty: trade policy, vs. 5-year average | Cost of living | Attention | very high (+2.3) |
 | Global Supply Chain Pressure Index, level | Cost of living | Conditions | very high (+2.2) |
@@ -51,4 +52,3 @@ The signals whose moves, times their weights, did most to change the reading. Re
 | Expected inflation, next 5 years (median), level | Cost of living | Sentiment | very high (+1.8) |
 | CPI-U: all items, 3-month annualized | Cost of living | Conditions | very high (+1.7) |
 | 30-year fixed mortgage rate, 13-week change | Cost of living | Conditions | very high (+1.7) |
-| Brent crude oil spot price, 13-week change | Geopolitical | Conditions | very high (+1.7) |

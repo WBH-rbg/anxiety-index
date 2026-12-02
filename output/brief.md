@@ -1,21 +1,21 @@
 # Anxiety Index brief: week ending 2026-11-28
 
-*Issued 2026-12-01. Data through 2026-12-01.*
+*Issued 2026-12-02. Data through 2026-12-02.*
 
-## 26 — Moderate, down 14.4 on the week
+## 27 — Moderate, down 15.2 on the week
 
 Down 35 points over four weeks. Attention is spread across many stories, so new ones find room.
 
-**So far this week:** 19 (Low), -7.8 against the completed week. Provisional; it will move as the week's data arrive.
+**So far this week:** 19 (Low), -8.0 against the completed week. Provisional; it will move as the week's data arrive.
 
 ## What is driving it
 
 | Dimension | Reading | Band | Change | Share of this week's anxiety |
 |---|---|---|---|---|
-| Cost of living | 62 | Elevated | -9 | 63% |
-| Jobs and financial security | 57 | Elevated | +9 | 19% |
-| Geopolitical | 64 | Elevated | -16 | 9% |
-| Political and institutional | 59 | Elevated | -5 | 6% |
+| Cost of living | 62 | Elevated | -9 | 62% |
+| Jobs and financial security | 56 | Elevated | +9 | 19% |
+| Political and institutional | 65 | Elevated | -4 | 12% |
+| Geopolitical | 64 | Elevated | -15 | 5% |
 | Disasters, climate and health | 41 | Moderate | +1 | 2% |
 | Public safety and unrest | 3 | Low | -8 | 1% |
 
@@ -44,17 +44,17 @@ The headline follows an attention budget: the hottest dimension counts in full, 
 | Weeks ahead | Week ending | Expected | 80% range | Chance of High or Severe | Chance below 50 |
 |---|---|---|---|---|---|
 | 1 | 2026-12-05 | 28 (Moderate) | 19–38 | 0% | 97% |
-| 2 | 2026-12-12 | 30 (Moderate) | 16–45 | 1% | 94% |
-| 4 | 2026-12-26 | 33 (Moderate) | 12–55 | 1% | 86% |
-| 8 | 2027-01-23 | 36 (Moderate) | 7–64 | 3% | 72% |
+| 2 | 2026-12-12 | 31 (Moderate) | 16–46 | 1% | 93% |
+| 4 | 2026-12-26 | 33 (Moderate) | 13–55 | 1% | 85% |
+| 8 | 2027-01-23 | 36 (Moderate) | 7–65 | 3% | 72% |
 
 A small statistical model with a published track record (`forecast.md`); it beats "no change" only modestly at short horizons. Readings far above normal tend to ease; shock-driven anxiety fades faster than cost-of-living and political pressure.
 
 ## If something breaks
 
-- Geopolitical flare-up: conflict coverage doubles, GPR threats +50%, Brent +15%: 26 → 55
-- Initial jobless claims jump 30% for the week: 26 → 49
-- Major hurricane landfall: 60 counties declared, disaster coverage triples: 26 → 43
+- Geopolitical flare-up: conflict coverage doubles, GPR threats +50%, Brent +15%: 27 → 56
+- Initial jobless claims jump 30% for the week: 27 → 49
+- Major hurricane landfall: 60 counties declared, disaster coverage triples: 27 → 43
 
 ---
 
