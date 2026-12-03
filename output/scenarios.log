@@ -4,15 +4,15 @@
   warnings.warn(
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/google/cloud/bigquery/table.py:2131: UserWarning: BigQuery Storage module not found, fetch data with the REST endpoint instead.
   warnings.warn(
-gas_up_10pct: 27 -> 32 (+4.9, Moderate)
-hot_cpi_print: 27 -> 33 (+6.3, Moderate)
-fed_surprise_hike: 27 -> 39 (+12.2, Moderate)
-jobless_claims_spike: 27 -> 49 (+22.3, Moderate)
-major_california_quake: 27 -> 38 (+11.7, Moderate)
-gulf_hurricane_landfall: 27 -> 43 (+16.3, Moderate)
-war_coverage_doubles: 27 -> 56 (+28.9, Elevated)
-mass_shooting_national: 27 -> 41 (+14.2, Moderate)
-government_shutdown: 27 -> 40 (+13.4, Moderate)
-calm_week: 27 -> 23 (-3.7, Moderate)
+gas_up_10pct: 28 -> 33 (+4.9, Moderate)
+hot_cpi_print: 28 -> 34 (+6.3, Moderate)
+fed_surprise_hike: 28 -> 40 (+12.3, Moderate)
+jobless_claims_spike: 28 -> 50 (+22.4, Elevated)
+major_california_quake: 28 -> 43 (+15.4, Moderate)
+gulf_hurricane_landfall: 28 -> 48 (+20.2, Moderate)
+war_coverage_doubles: 28 -> 57 (+29.6, Elevated)
+mass_shooting_national: 28 -> 41 (+13.5, Moderate)
+government_shutdown: 28 -> 43 (+14.9, Moderate)
+calm_week: 28 -> 24 (-3.6, Moderate)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/google/cloud/bigquery/_pandas_helpers.py:486: FutureWarning: Loading pandas DataFrame into BigQuery will require pandas-gbq package version 0.26.1 or greater in the future. Tried to import pandas-gbq and got: No module named 'pandas_gbq'
   warnings.warn(

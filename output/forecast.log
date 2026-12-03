@@ -8,24 +8,24 @@
   warnings.warn(
 # Outlook from the week ending 2026-11-28
 
-Current reading: **27 (Moderate)**. The table shows where a small statistical model expects the headline to be, with ranges taken from the model's own historical errors. Treat it as tendency, not prediction: at these horizons the model beats "no change" only modestly (see the track record below), and scheduled catalysts in `lookahead.md` can override any of it.
+Current reading: **28 (Moderate)**. The table shows where a small statistical model expects the headline to be, with ranges taken from the model's own historical errors. Treat it as tendency, not prediction: at these horizons the model beats "no change" only modestly (see the track record below), and scheduled catalysts in `lookahead.md` can override any of it.
 
 | Weeks ahead | Week ending | Expected | 50% range | 80% range | Chance up 5+ | Chance down 5+ | Chance High or Severe | Chance below 50 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 2026-12-05 | 28 (Moderate) | 24–32 | 19–38 | 24% | 16% | 0% | 97% |
-| 2 | 2026-12-12 | 31 (Moderate) | 24–36 | 16–46 | 43% | 20% | 1% | 93% |
-| 4 | 2026-12-26 | 33 (Moderate) | 23–42 | 13–55 | 54% | 22% | 1% | 85% |
-| 8 | 2027-01-23 | 36 (Moderate) | 23–52 | 7–65 | 61% | 24% | 3% | 72% |
+| 1 | 2026-12-05 | 29 (Moderate) | 25–32 | 20–39 | 24% | 17% | 0% | 97% |
+| 2 | 2026-12-12 | 32 (Moderate) | 25–37 | 17–47 | 42% | 20% | 1% | 93% |
+| 4 | 2026-12-26 | 34 (Moderate) | 24–44 | 14–56 | 54% | 22% | 2% | 84% |
+| 8 | 2027-01-23 | 37 (Moderate) | 24–53 | 8–66 | 61% | 24% | 3% | 70% |
 
 ## Why (four-week horizon)
 
 Expected change in points, by what is driving it:
 
-- Where the reading sits relative to normal, and its recent momentum: **+3.6**
+- Where the reading sits relative to normal, and its recent momentum: **+3.2**
 - How much of it is shock-driven (safety, geopolitics, disasters), which fades faster: **+1.8**
-- How much of it is background pressure (cost of living, jobs, politics), which persists: **+0.9**
+- How much of it is background pressure (cost of living, jobs, politics), which persists: **+1.1**
 
-Largest single factors: public safety and unrest reading (+2.6); the hottest dimension (+1.9); the headline level (+1.5); political and institutional reading (+0.8).
+Largest single factors: public safety and unrest reading (+2.6); the hottest dimension (+1.6); the headline level (+1.4); political and institutional reading (+1.0).
 
 ## What has usually happened from here
 
@@ -34,16 +34,16 @@ Weeks since 2010 that showed the same band, and where the headline was afterward
 | Band now | Weeks ahead | Weeks | Average then | Average later | Higher by 5+ | Lower by 5+ | High or Severe later | Below 50 later |
 |---|---|---|---|---|---|---|---|---|
 | Low | 2 | 142 | 9.9 | 17.1 | 36% | 13% | 1% | 93% |
-| **Moderate** | 2 | 258 | 35.8 | 37.4 | 38% | 35% | 1% | 78% |
-| Elevated | 2 | 297 | 64.6 | 60.7 | 22% | 41% | 8% | 23% |
-| High | 2 | 146 | 87.6 | 85.8 | 11% | 28% | 82% | 0% |
+| **Moderate** | 2 | 258 | 35.9 | 37.4 | 38% | 35% | 1% | 77% |
+| Elevated | 2 | 298 | 64.7 | 60.7 | 22% | 43% | 8% | 23% |
+| High | 2 | 145 | 87.6 | 86.0 | 11% | 28% | 83% | 0% |
 | Severe | 2 | 38 | 97.7 | 96.1 | 0% | 11% | 100% | 0% |
 | Low | 4 | 142 | 9.9 | 21.7 | 51% | 11% | 0% | 88% |
-| **Moderate** | 4 | 258 | 35.8 | 39.3 | 45% | 36% | 2% | 68% |
-| Elevated | 4 | 295 | 64.6 | 58.4 | 25% | 48% | 14% | 33% |
-| High | 4 | 146 | 87.6 | 83.2 | 16% | 43% | 69% | 1% |
+| **Moderate** | 4 | 258 | 35.9 | 39.4 | 45% | 36% | 2% | 68% |
+| Elevated | 4 | 296 | 64.7 | 58.3 | 26% | 49% | 14% | 33% |
+| High | 4 | 145 | 87.6 | 83.5 | 17% | 43% | 70% | 1% |
 | Severe | 4 | 38 | 97.7 | 93.5 | 0% | 29% | 95% | 0% |
 | Low | 8 | 142 | 9.9 | 31.1 | 67% | 11% | 0% | 75% |
-| **Moderate** | 8 | 258 | 35.8 | 41.1 | 55% | 34% | 4% | 59% |
-| Elevated | 8 | 291 | 64.6 | 55.7 | 31% | 54% | 20% | 42% |
-| High | 8 | 146 | 87.6 | 76.9 | 21% | 5
+| **Moderate** | 8 | 258 | 35.9 | 41.1 | 53% | 34% | 4% | 59% |
+| Elevated | 8 | 292 | 64.7 | 55.6 | 30% | 54% | 20% | 43% |
+| High | 8 | 145 | 87.6 | 77.3 | 21% | 5

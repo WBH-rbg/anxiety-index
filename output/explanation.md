@@ -1,8 +1,8 @@
 # Anxiety Index: week ending 2026-11-28
 
-**27 (Moderate)**, -15.2 vs last week, -35.2 vs four weeks ago. News concentration: 2th percentile (attention is spread out).
+**28 (Moderate)**, -14.9 vs last week, -34.2 vs four weeks ago. News concentration: 2th percentile (attention is spread out).
 
-**So far this week** (ending 2026-12-05, data through 2026-12-02): **19 (Low)**, -8.0 vs the completed week. Hottest: political and institutional 60, cost of living 60. Moving: jobs and financial security -20; geopolitical -20. Provisional: daily inputs use the trailing seven days, and the reading will move as the week's data arrive.
+**So far this week** (ending 2026-12-05, data through 2026-12-03): **22 (Moderate)**, -5.5 vs the completed week. Hottest: disasters, climate and health 67, political and institutional 63. Moving: jobs and financial security -20; disasters, climate and health +17. Provisional: daily inputs use the trailing seven days, and the reading will move as the week's data arrive.
 
 ## Dimensions
 
@@ -10,12 +10,12 @@
 |---|---|---|---|---|
 | Cost of living | 62 | Elevated | -9 | 62% |
 | Jobs and financial security | 56 | Elevated | +9 | 19% |
-| Political and institutional | 65 | Elevated | -4 | 12% |
-| Geopolitical | 64 | Elevated | -15 | 5% |
-| Disasters, climate and health | 41 | Moderate | +1 | 2% |
+| Political and institutional | 68 | Elevated | -3 | 12% |
+| Geopolitical | 66 | Elevated | -14 | 5% |
+| Disasters, climate and health | 50 | Moderate | +3 | 2% |
 | Public safety and unrest | 3 | Low | -8 | 1% |
 
-On the week, dimensions moved up on jobs and financial security (+9); down on geopolitical (-15), cost of living (-9), public safety and unrest (-8), political and institutional (-4). The headline weights the hottest dimension most, so moves in the leading dimensions matter more than moves at the bottom of the table.
+On the week, dimensions moved up on jobs and financial security (+9), disasters, climate and health (+3); down on geopolitical (-14), cost of living (-9), public safety and unrest (-8). The headline weights the hottest dimension most, so moves in the leading dimensions matter more than moves at the bottom of the table.
 
 ## What changed since last week
 
@@ -49,6 +49,6 @@ The signals whose moves, times their weights, did most to change the reading. Re
 | SCE: expected inflation, 1 year (median), level | Cost of living | Sentiment | very high (+2.0) |
 | Cboe VIX close, vs. 12-month average | Jobs and financial security | Sentiment | very high (+2.0) |
 | Index of Consumer Sentiment, level | Jobs and financial security | Sentiment | very high (+1.9) |
+| Brent crude oil spot price, 13-week change | Geopolitical | Conditions | very high (+1.8) |
 | Expected inflation, next 5 years (median), level | Cost of living | Sentiment | very high (+1.8) |
 | CPI-U: all items, 3-month annualized | Cost of living | Conditions | very high (+1.7) |
-| 30-year fixed mortgage rate, 13-week change | Cost of living | Conditions | very high (+1.7) |
