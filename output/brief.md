@@ -1,21 +1,21 @@
 # Anxiety Index brief: week ending 2026-11-28
 
-*Issued 2026-12-03. Data through 2026-12-03.*
+*Issued 2026-12-04. Data through 2026-12-04.*
 
-## 28 — Moderate, down 14.9 on the week
+## 29 — Moderate, down 16.9 on the week
 
-Down 34 points over four weeks. Attention is spread across many stories, so new ones find room.
+Down 33 points over four weeks. Attention is spread across many stories, so new ones find room.
 
-**So far this week:** 22 (Moderate), -5.5 against the completed week. Provisional; it will move as the week's data arrive.
+**So far this week:** 23 (Moderate), -6.4 against the completed week. Provisional; it will move as the week's data arrive.
 
 ## What is driving it
 
 | Dimension | Reading | Band | Change | Share of this week's anxiety |
 |---|---|---|---|---|
 | Cost of living | 62 | Elevated | -9 | 62% |
-| Jobs and financial security | 56 | Elevated | +9 | 19% |
-| Political and institutional | 68 | Elevated | -3 | 12% |
-| Geopolitical | 66 | Elevated | -14 | 5% |
+| Geopolitical | 76 | Elevated | -11 | 19% |
+| Political and institutional | 68 | Elevated | -2 | 12% |
+| Jobs and financial security | 47 | Moderate | -1 | 5% |
 | Disasters, climate and health | 50 | Moderate | +3 | 2% |
 | Public safety and unrest | 3 | Low | -8 | 1% |
 
@@ -34,8 +34,8 @@ The headline follows an attention budget: the hottest dimension counts in full, 
 | 2026-11-30 | Atlantic hurricane season ends | headline -3 in the week, +2 the week after; disasters, climate and health -1 (23 past cases) |
 | 2026-12-04 | Jobs report for November 2026 | none to speak of (141 past cases) |
 | 2026-12-09 | FOMC decision | none to speak of (94 past cases) |
-| 2026-12-10 | CPI for November 2026 | headline +1 in the week, +0 the week after (141 past cases) |
-| 2026-12-11 | Government funding deadline (FY2027 CR expires) | headline -2 in the week, -1 the week after; political and institutional -2 (13 past cases) |
+| 2026-12-10 | CPI for November 2026 | headline +1 in the week, -0 the week after (141 past cases) |
+| 2026-12-11 | Government funding deadline (FY2027 CR expires) | headline -2 in the week, -1 the week after; political and institutional -3 (13 past cases) |
 
 - Avengers: Doomsday opening weekend (2026-12-18 to 2026-12-20), shared-attention scale 1 of 3
 
@@ -43,18 +43,18 @@ The headline follows an attention budget: the hottest dimension counts in full, 
 
 | Weeks ahead | Week ending | Expected | 80% range | Chance of High or Severe | Chance below 50 |
 |---|---|---|---|---|---|
-| 1 | 2026-12-05 | 29 (Moderate) | 20–39 | 0% | 97% |
-| 2 | 2026-12-12 | 32 (Moderate) | 17–47 | 1% | 93% |
+| 1 | 2026-12-05 | 30 (Moderate) | 21–40 | 0% | 96% |
+| 2 | 2026-12-12 | 32 (Moderate) | 18–47 | 1% | 92% |
 | 4 | 2026-12-26 | 34 (Moderate) | 14–56 | 2% | 84% |
-| 8 | 2027-01-23 | 37 (Moderate) | 8–66 | 3% | 70% |
+| 8 | 2027-01-23 | 37 (Moderate) | 8–65 | 3% | 70% |
 
 A small statistical model with a published track record (`forecast.md`); it beats "no change" only modestly at short horizons. Readings far above normal tend to ease; shock-driven anxiety fades faster than cost-of-living and political pressure.
 
 ## If something breaks
 
-- Geopolitical flare-up: conflict coverage doubles, GPR threats +50%, Brent +15%: 28 → 57
-- Initial jobless claims jump 30% for the week: 28 → 50
-- Major hurricane landfall: 60 counties declared, disaster coverage triples: 28 → 48
+- Geopolitical flare-up: conflict coverage doubles, GPR threats +50%, Brent +15%: 29 → 63
+- Major hurricane landfall: 60 counties declared, disaster coverage triples: 29 → 49
+- Initial jobless claims jump 30% for the week: 29 → 48
 
 ---
 
