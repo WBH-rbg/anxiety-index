@@ -1,9 +1,9 @@
 series,weeks,corr_level,corr_detrended,corr_lead-4,corr_lead-2,corr_lead-1,corr_lead+1,corr_lead+2,corr_lead+4
-Wikipedia views: Anxiety,596,-0.257,-0.306,-0.308,-0.306,-0.307,-0.314,-0.314,-0.304
-Wikipedia views: Anxiety disorder,596,-0.374,-0.273,-0.24,-0.261,-0.267,-0.273,-0.267,-0.242
-Wikipedia views: Panic attack,596,-0.293,-0.165,-0.148,-0.161,-0.16,-0.179,-0.19,-0.194
-News share: boycotts,613,-0.138,-0.077,-0.065,-0.062,-0.069,-0.072,-0.093,-0.075
-Average tone of all US news (sign flipped),613,0.027,0.149,0.075,0.114,0.145,0.046,-0.001,-0.057
-Share of US event coverage: conflict,1352,-0.017,0.133,0.038,0.082,0.112,0.089,0.068,0.046
-"Hostile acts toward businesses, share of US event coverage",1352,0.037,-0.051,-0.043,-0.046,-0.047,-0.043,-0.035,-0.04
-Hostile share of business-related coverage,1352,-0.082,0.014,0.009,0.018,0.021,0.001,0.01,0.006
+Wikipedia views: Anxiety,597,-0.25,-0.305,-0.302,-0.304,-0.304,-0.313,-0.313,-0.303
+Wikipedia views: Anxiety disorder,597,-0.369,-0.276,-0.235,-0.261,-0.267,-0.274,-0.267,-0.241
+Wikipedia views: Panic attack,597,-0.287,-0.165,-0.144,-0.158,-0.157,-0.178,-0.189,-0.193
+News share: boycotts,614,-0.134,-0.073,-0.065,-0.058,-0.067,-0.069,-0.092,-0.075
+Average tone of all US news (sign flipped),614,0.031,0.152,0.075,0.114,0.147,0.048,-0.0,-0.06
+Share of US event coverage: conflict,1353,-0.016,0.133,0.039,0.083,0.114,0.089,0.068,0.046
+"Hostile acts toward businesses, share of US event coverage",1353,0.038,-0.05,-0.043,-0.047,-0.047,-0.041,-0.035,-0.04
+Hostile share of business-related coverage,1353,-0.08,0.016,0.009,0.018,0.021,0.002,0.01,0.006
