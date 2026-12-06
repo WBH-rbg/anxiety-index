@@ -1,6 +1,8 @@
 # Anxiety Index: week ending 2026-12-05
 
-**23 (Moderate)**, -5.8 vs last week, -38.6 vs four weeks ago. News concentration: 17th percentile (attention is spread out).
+**23 (Moderate)**, -5.9 vs last week, -37.8 vs four weeks ago. News concentration: 25th percentile (attention is moderately concentrated).
+
+**So far this week** (ending 2026-12-12, data through 2026-12-06): **21 (Moderate)**, -2.4 vs the completed week. Hottest: disasters, climate and health 62, cost of living 60. Moving: geopolitical -21; political and institutional -7. Provisional: daily inputs use the trailing seven days, and the reading will move as the week's data arrive.
 
 ## Dimensions
 
@@ -8,12 +10,12 @@
 |---|---|---|---|---|
 | Cost of living | 59 | Elevated | -2 | 65% |
 | Disasters, climate and health | 66 | Elevated | +16 | 13% |
-| Political and institutional | 65 | Elevated | -4 | 13% |
-| Geopolitical | 56 | Elevated | -19 | 5% |
+| Political and institutional | 64 | Elevated | -3 | 13% |
+| Geopolitical | 57 | Elevated | -19 | 5% |
 | Jobs and financial security | 36 | Moderate | -11 | 2% |
-| Public safety and unrest | 20 | Low | +16 | 1% |
+| Public safety and unrest | 25 | Moderate | +21 | 1% |
 
-On the week, dimensions moved up on public safety and unrest (+16), disasters, climate and health (+16); down on geopolitical (-19), jobs and financial security (-11), political and institutional (-4). The headline weights the hottest dimension most, so moves in the leading dimensions matter more than moves at the bottom of the table.
+On the week, dimensions moved up on public safety and unrest (+21), disasters, climate and health (+16); down on geopolitical (-19), jobs and financial security (-11), political and institutional (-3). The headline weights the hottest dimension most, so moves in the leading dimensions matter more than moves at the bottom of the table.
 
 ## What changed since last week
 
@@ -23,9 +25,9 @@ The signals whose moves, times their weights, did most to change the reading. Re
 |---|---|---|---|---|---|
 | Share of US event coverage: protests, attention vs. 3-year norm | Public safety and unrest | Attention | very high (+1.6) | +2.4 | 1.0 |
 | Initial unemployment claims (NSA, sum of states), 12-month change | Jobs and financial security | Conditions | very low (-1.5) | -1.2 | 1.2 |
+| News share: violence, protest, extremism, attention vs. 3-year norm | Public safety and unrest | Attention | normal (-0.4) | +0.9 | 1.5 |
 | Share of US event coverage: assaults, fights, mass violence, attention vs. 3-year norm | Public safety and unrest | Attention | normal (-0.3) | +1.1 | 1.0 |
-| Wikipedia views: Layoff, attention vs. 3-year norm | Jobs and financial security | Attention | high (+0.8) | +1.7 | 0.5 |
-| News share: violence, protest, extremism, attention vs. 3-year norm | Public safety and unrest | Attention | low (-0.9) | +0.4 | 1.5 |
+| Wikipedia views: Layoff, attention vs. 3-year norm | Jobs and financial security | Attention | normal (+0.6) | +1.5 | 0.5 |
 | Disaster declaration impulse (declared counties per week), level | Disasters, climate and health | Conditions | high (+1.4) | +0.6 | 1.0 |
 | Geopolitical Risk: United States, vs. 5-year average | Geopolitical | Attention | normal (-0.5) | -1.1 | 0.5 |
 | Continued unemployment claims (NSA, sum of states), 12-month change | Jobs and financial security | Conditions | very low (-1.3) | -0.9 | 0.6 |
