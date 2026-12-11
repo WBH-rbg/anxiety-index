@@ -1,8 +1,8 @@
 # Anxiety Index: week ending 2026-12-05
 
-**23 (Moderate)**, -4.2 vs last week, -37.3 vs four weeks ago. News concentration: 25th percentile (attention is moderately concentrated).
+**22 (Moderate)**, -3.9 vs last week, -37.8 vs four weeks ago. News concentration: 25th percentile (attention is moderately concentrated).
 
-**So far this week** (ending 2026-12-12, data through 2026-12-10): **18 (Low)**, -5.0 vs the completed week. Hottest: cost of living 58, disasters, climate and health 54. Moving: geopolitical -14; disasters, climate and health -14. Provisional: daily inputs use the trailing seven days, and the reading will move as the week's data arrive.
+**So far this week** (ending 2026-12-12, data through 2026-12-11): **18 (Low)**, -4.4 vs the completed week. Hottest: cost of living 59, political and institutional 56. Moving: disasters, climate and health -17; geopolitical -11. Provisional: daily inputs use the trailing seven days, and the reading will move as the week's data arrive.
 
 ## Dimensions
 
@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | Cost of living | 59 | Elevated | -2 | 65% |
 | Disasters, climate and health | 68 | Elevated | +15 | 13% |
-| Political and institutional | 64 | Elevated | -5 | 13% |
+| Political and institutional | 62 | Elevated | -5 | 13% |
 | Geopolitical | 48 | Moderate | -18 | 5% |
 | Jobs and financial security | 36 | Moderate | -11 | 2% |
 | Public safety and unrest | 25 | Moderate | +21 | 1% |
@@ -31,7 +31,7 @@ The signals whose moves, times their weights, did most to change the reading. Re
 | Geopolitical Risk: United States, vs. 5-year average | Geopolitical | Attention | normal (-0.5) | -1.1 | 0.5 |
 | Continued unemployment claims (NSA, sum of states), 12-month change | Jobs and financial security | Conditions | very low (-1.3) | -0.9 | 0.6 |
 | Disaster declaration impulse (declared counties per week), level | Disasters, climate and health | Conditions | very high (+1.6) | +0.5 | 1.0 |
-| Earthquake shock impulse (US, magnitude-weighted), level | Disasters, climate and health | Conditions | high (+0.9) | +0.7 | 0.6 |
+| Earthquake shock impulse (US, magnitude-weighted), level | Disasters, climate and health | Conditions | high (+0.9) | +0.8 | 0.6 |
 | US regular gasoline retail price, % vs. 12-month average | Cost of living | Conditions | low (-0.9) | -0.4 | 1.2 |
 | JOLTS: layoffs and discharges, % vs. 12-month average | Jobs and financial security | Conditions | very low (-1.5) | -0.7 | 0.6 |
 | US Economic Policy Uncertainty (news-based), vs. 5-year average | Political and institutional | Attention | normal (+0.2) | +0.8 | 0.5 |
