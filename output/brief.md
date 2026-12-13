@@ -1,21 +1,23 @@
 # Anxiety Index brief: week ending 2026-12-12
 
-*Issued 2026-12-12. Data through 2026-12-12.*
+*Issued 2026-12-13. Data through 2026-12-13.*
 
-## 23 — Moderate, little changed on the week (+0.0)
+## 24 — Moderate, down 6.1 on the week
 
-Down 31 points over four weeks.
+Down 30 points over four weeks.
+
+**So far this week:** 20 (Low), -3.9 against the completed week. Provisional; it will move as the week's data arrive.
 
 ## What is driving it
 
 | Dimension | Reading | Band | Change | Share of this week's anxiety |
 |---|---|---|---|---|
-| Jobs and financial security | 63 | Elevated | +17 | 43% |
-| Cost of living | 59 | Elevated | +0 | 36% |
-| Political and institutional | 57 | Elevated | -4 | 14% |
-| Disasters, climate and health | 50 | Moderate | -18 | 4% |
-| Geopolitical | 36 | Moderate | -11 | 3% |
-| Public safety and unrest | 23 | Moderate | -1 | 1% |
+| Cost of living | 59 | Elevated | -0 | 64% |
+| Jobs and financial security | 61 | Elevated | +15 | 19% |
+| Political and institutional | 56 | Elevated | -5 | 6% |
+| Disasters, climate and health | 64 | Elevated | -16 | 6% |
+| Geopolitical | 37 | Moderate | -11 | 2% |
+| Public safety and unrest | 24 | Moderate | -0 | 1% |
 
 The headline follows an attention budget: the hottest dimension counts in full, the next at half, the next at a quarter. Shares are exact. `explanation.md` lists the individual signals behind each move.
 
@@ -35,18 +37,18 @@ The headline follows an attention budget: the hottest dimension counts in full, 
 
 | Weeks ahead | Week ending | Expected | 80% range | Chance of High or Severe | Chance below 50 |
 |---|---|---|---|---|---|
-| 1 | 2026-12-19 | 25 (Moderate) | 15–35 | 0% | 98% |
-| 2 | 2026-12-26 | 27 (Moderate) | 12–42 | 1% | 95% |
-| 4 | 2027-01-09 | 29 (Moderate) | 9–52 | 1% | 88% |
-| 8 | 2027-02-06 | 34 (Moderate) | 4–62 | 2% | 75% |
+| 1 | 2026-12-19 | 26 (Moderate) | 16–35 | 0% | 98% |
+| 2 | 2026-12-26 | 28 (Moderate) | 13–43 | 1% | 95% |
+| 4 | 2027-01-09 | 30 (Moderate) | 10–52 | 1% | 88% |
+| 8 | 2027-02-06 | 34 (Moderate) | 5–63 | 2% | 74% |
 
 A small statistical model with a published track record (`forecast.md`); it beats "no change" only modestly at short horizons. Readings far above normal tend to ease; shock-driven anxiety fades faster than cost-of-living and political pressure.
 
 ## If something breaks
 
-- Mass shooting dominates the week: violence coverage +80%, shooting pageviews x10: 23 → 59
-- Initial jobless claims jump 30% for the week: 23 → 47
-- Major hurricane landfall: 60 counties declared, disaster coverage triples: 23 → 46
+- Mass shooting dominates the week: violence coverage +80%, shooting pageviews x10: 24 → 58
+- Major hurricane landfall: 60 counties declared, disaster coverage triples: 24 → 51
+- Initial jobless claims jump 30% for the week: 24 → 49
 
 ---
 
