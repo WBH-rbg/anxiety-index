@@ -1,6 +1,6 @@
 # Validation report
 
-Generated 2026-12-13. Methodology v0.1 prototype.
+Generated 2026-12-14. Methodology v0.1 prototype.
 
 ## 1. Face validity
 
@@ -10,16 +10,16 @@ Does the index read tense when everyone remembers tension, and calm when they re
 |---|---|---|---|---|---|---|
 | 9/11 and aftermath | tense | 86.8 | 99.9 | 8 | 11 | pass |
 | Iraq invasion | tense | 87.4 | 94.0 | 6 | 7 | pass |
-| Mid-2000s calm | calm | 21.7 | 69.0 | 0 | 131 | pass |
+| Mid-2000s calm | calm | 21.7 | 69.1 | 0 | 131 | pass |
 | Financial crisis | tense | 86.4 | 99.8 | 20 | 29 | pass |
 | Debt-ceiling summer | tense | 70.1 | 83.1 | 1 | 7 | pass |
 | 2013-2015 calm | calm | 19.9 | 76.7 | 0 | 156 | pass |
 | COVID onset | tense | 81.9 | 88.1 | 6 | 8 | pass |
-| Summer 2020 | tense | 98.0 | 100.0 | 7 | 7 | pass |
-| Jan 6 week | tense | 86.0 | 90.6 | 2 | 3 | pass |
-| Ukraine invasion | tense | 98.3 | 99.1 | 5 | 5 | pass |
+| Summer 2020 | tense | 98.1 | 100.0 | 7 | 7 | pass |
+| Jan 6 week | tense | 86.0 | 90.5 | 2 | 3 | pass |
+| Ukraine invasion | tense | 98.5 | 99.1 | 5 | 5 | pass |
 | Inflation peak | tense | 97.1 | 99.4 | 6 | 6 | pass |
-| Spring 2025 tariffs | tense | 95.9 | 98.9 | 4 | 4 | pass |
+| Spring 2025 tariffs | tense | 95.9 | 98.5 | 4 | 4 | pass |
 
 ## 2. External series
 
@@ -27,14 +27,14 @@ Correlation of the weekly headline with series that should track public anxiety 
 
 | Series | Weeks | Level | Detrended | lead−4 | lead−2 | lead−1 | lead+1 | lead+2 | lead+4 |
 |---|---|---|---|---|---|---|---|---|---|
-| Wikipedia views: Anxiety | 598 | -0.244 | -0.305 | -0.302 | -0.303 | -0.304 | -0.315 | -0.314 | -0.304 |
-| Wikipedia views: Anxiety disorder | 598 | -0.364 | -0.277 | -0.234 | -0.26 | -0.268 | -0.276 | -0.27 | -0.241 |
-| Wikipedia views: Panic attack | 598 | -0.28 | -0.161 | -0.143 | -0.155 | -0.155 | -0.175 | -0.186 | -0.193 |
-| News share: boycotts | 615 | -0.132 | -0.071 | -0.066 | -0.058 | -0.064 | -0.069 | -0.09 | -0.075 |
-| Average tone of all US news (sign flipped) | 615 | 0.033 | 0.153 | 0.075 | 0.116 | 0.149 | 0.049 | 0.002 | -0.059 |
-| Share of US event coverage: conflict | 1353 | -0.016 | 0.133 | 0.039 | 0.083 | 0.114 | 0.089 | 0.068 | 0.046 |
-| Hostile acts toward businesses, share of US event coverage | 1353 | 0.037 | -0.051 | -0.043 | -0.047 | -0.047 | -0.042 | -0.035 | -0.04 |
-| Hostile share of business-related coverage | 1353 | -0.08 | 0.015 | 0.008 | 0.018 | 0.021 | 0.002 | 0.01 | 0.006 |
+| Wikipedia views: Anxiety | 598 | -0.245 | -0.307 | -0.303 | -0.305 | -0.306 | -0.316 | -0.316 | -0.306 |
+| Wikipedia views: Anxiety disorder | 598 | -0.365 | -0.278 | -0.234 | -0.262 | -0.269 | -0.277 | -0.271 | -0.243 |
+| Wikipedia views: Panic attack | 598 | -0.281 | -0.163 | -0.145 | -0.157 | -0.157 | -0.177 | -0.188 | -0.195 |
+| News share: boycotts | 615 | -0.131 | -0.071 | -0.065 | -0.057 | -0.064 | -0.067 | -0.09 | -0.076 |
+| Average tone of all US news (sign flipped) | 615 | 0.032 | 0.153 | 0.075 | 0.116 | 0.15 | 0.05 | 0.004 | -0.058 |
+| Share of US event coverage: conflict | 1354 | -0.016 | 0.133 | 0.04 | 0.084 | 0.113 | 0.089 | 0.068 | 0.046 |
+| Hostile acts toward businesses, share of US event coverage | 1354 | 0.036 | -0.053 | -0.044 | -0.047 | -0.048 | -0.043 | -0.035 | -0.04 |
+| Hostile share of business-related coverage | 1354 | -0.081 | 0.014 | 0.008 | 0.018 | 0.021 | 0.001 | 0.01 | 0.006 |
 
 ## 3. Corporate backlash events (curated outcome log)
 
@@ -44,10 +44,10 @@ By severity (1 = brief viral moment, 5 = sustained national controversy):
 
 | Severity | Episodes | Mean reading the week before |
 |---|---|---|
-| 1 | 2 | 25.6 |
+| 1 | 2 | 25.7 |
 | 2 | 39 | 54.0 |
 | 3 | 44 | 66.4 |
-| 4 | 23 | 58.7 |
+| 4 | 23 | 58.6 |
 | 5 | 11 | 56.0 |
 
 Episodes in the following two weeks, per 100 weeks, by the band shown that week:
@@ -56,8 +56,8 @@ Episodes in the following two weeks, per 100 weeks, by the band shown that week:
 |---|---|---|---|
 | Low | 57 | 28.1 | 21.1 |
 | Moderate | 174 | 43.1 | 27.0 |
-| Elevated | 219 | 41.1 | 34.2 |
-| High | 125 | 51.2 | 38.4 |
+| Elevated | 218 | 41.3 | 34.4 |
+| High | 126 | 50.8 | 38.1 |
 | Severe | 38 | 42.1 | 34.2 |
 
 Same test split by era (the log is denser after 2023, and those years were tenser, so each era is checked on its own):
@@ -68,31 +68,31 @@ Same test split by era (the log is denser after 2023, and those years were tense
 | 2015-2023 | Elevated | 154 | 27.3 |
 | 2015-2023 | High/Severe | 136 | 39.7 |
 | 2024-2026 | Low/Moderate | 62 | 40.3 |
-| 2024-2026 | Elevated | 65 | 50.8 |
-| 2024-2026 | High/Severe | 27 | 25.9 |
+| 2024-2026 | Elevated | 64 | 51.6 |
+| 2024-2026 | High/Severe | 28 | 25.0 |
 
 Dimension readings the week before episodes vs. all weeks:
 
 | Dimension | Before episodes | All weeks | Difference |
 |---|---|---|---|
 | Jobs and financial security | 65.5 | 59.1 | +6.4 |
-| Political and institutional | 62.8 | 56.6 | +6.2 |
+| Political and institutional | 62.5 | 56.6 | +5.9 |
 | Cost of living | 62.2 | 60.3 | +1.9 |
 | Disasters, climate and health | 54.4 | 51.9 | +2.5 |
 | Geopolitical | 51.3 | 53.9 | -2.6 |
-| Public safety and unrest | 47.0 | 46.2 | +0.8 |
+| Public safety and unrest | 47.0 | 46.1 | +0.9 |
 
 Does the hot dimension predict the *kind* of episode? Each trigger type is paired with the dimension it should feed on; the table compares that dimension's reading the week before episodes of that type with its reading before other types and in all weeks, and how often it was the hottest dimension.
 
 | Trigger type | Dimension | Episodes | Dim. before this type | Before other types | All weeks | Hottest dim. before this type | Before other types |
 |---|---|---|---|---|---|---|---|
-| political_stance | Political and institutional | 35 | 68.0 | 60.6 | 56.6 | 17% | 17% |
-| executive_statement | Political and institutional | 11 | 62.8 | 62.8 | 56.6 | 18% | 17% |
+| political_stance | Political and institutional | 35 | 67.7 | 60.3 | 56.6 | 17% | 21% |
+| executive_statement | Political and institutional | 11 | 62.4 | 62.5 | 56.6 | 18% | 20% |
 | pricing | Cost of living | 9 | 60.5 | 62.4 | 60.3 | 22% | 20% |
 | labor_layoffs | Jobs and financial security | 9 | 62.9 | 65.7 | 59.1 | 33% | 25% |
-| product_safety | Disasters, climate and health | 13 | 55.0 | 54.4 | 51.9 | 15% | 12% |
-| service_incident | Disasters, climate and health | 8 | 39.8 | 55.5 | 51.9 | 0% | 14% |
-| data_privacy | Political and institutional | 6 | 60.3 | 62.9 | 56.6 | 17% | 17% |
-| marketing_misstep | Public safety and unrest | 16 | 36.0 | 48.7 | 46.2 | 6% | 11% |
+| product_safety | Disasters, climate and health | 13 | 55.0 | 54.4 | 51.9 | 8% | 10% |
+| service_incident | Disasters, climate and health | 8 | 39.8 | 55.5 | 51.9 | 0% | 11% |
+| data_privacy | Political and institutional | 6 | 60.4 | 62.6 | 56.6 | 17% | 20% |
+| marketing_misstep | Public safety and unrest | 16 | 36.0 | 48.7 | 46.1 | 6% | 11% |
 
 Caveats: the log is curated and incomplete, episodes cluster in recent years when the log is richer, and the index was not tuned to this log. A clean result here is encouraging, not proof; a null result means the structure needs work.
