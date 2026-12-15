@@ -1,8 +1,8 @@
 # Anxiety Index: week ending 2026-12-12
 
-**24 (Moderate)**, -7.1 vs last week, -30.4 vs four weeks ago. News concentration: 41th percentile (attention is moderately concentrated).
+**24 (Moderate)**, -7.0 vs last week, -29.9 vs four weeks ago. News concentration: 41th percentile (attention is moderately concentrated).
 
-**So far this week** (ending 2026-12-19, data through 2026-12-14): **19 (Low)**, -4.8 vs the completed week. Hottest: political and institutional 61, jobs and financial security 56. Moving: geopolitical -19; disasters, climate and health -9. Provisional: daily inputs use the trailing seven days, and the reading will move as the week's data arrive.
+**So far this week** (ending 2026-12-19, data through 2026-12-15): **18 (Low)**, -5.9 vs the completed week. Hottest: political and institutional 63, cost of living 55. Moving: geopolitical -18; disasters, climate and health -13. Provisional: daily inputs use the trailing seven days, and the reading will move as the week's data arrive.
 
 ## Dimensions
 
@@ -10,12 +10,12 @@
 |---|---|---|---|---|
 | Cost of living | 59 | Elevated | -1 | 64% |
 | Jobs and financial security | 60 | Elevated | +14 | 19% |
-| Disasters, climate and health | 64 | Elevated | -16 | 6% |
-| Political and institutional | 64 | Elevated | -1 | 6% |
-| Geopolitical | 37 | Moderate | -11 | 2% |
+| Disasters, climate and health | 63 | Elevated | -16 | 6% |
+| Political and institutional | 64 | Elevated | +0 | 6% |
+| Geopolitical | 30 | Moderate | -18 | 2% |
 | Public safety and unrest | 11 | Low | -1 | 1% |
 
-On the week, dimensions moved up on jobs and financial security (+14); down on disasters, climate and health (-16), geopolitical (-11). The headline weights the hottest dimension most, so moves in the leading dimensions matter more than moves at the bottom of the table.
+On the week, dimensions moved up on jobs and financial security (+14); down on geopolitical (-18), disasters, climate and health (-16). The headline weights the hottest dimension most, so moves in the leading dimensions matter more than moves at the bottom of the table.
 
 ## What changed since last week
 
@@ -27,7 +27,6 @@ The signals whose moves, times their weights, did most to change the reading. Re
 | Disaster declaration impulse (declared counties per week), level | Disasters, climate and health | Conditions | very high (+1.8) | -1.1 | 1.0 |
 | News share: jobs, markets, rates, debt, attention vs. 3-year norm | Jobs and financial security | Attention | normal (+0.3) | +0.7 | 1.5 |
 | Trade Policy Uncertainty index, vs. 5-year average | Cost of living | Attention | extreme (+3.0) | +1.6 | 0.6 |
-| Geopolitical Risk: acts, daily, vs. 5-year average | Geopolitical | Attention | high (+1.5) | +1.7 | 0.5 |
 | Wikipedia views: Government shutdown, attention vs. 3-year norm | Political and institutional | Attention | high (+1.2) | +1.4 | 0.5 |
 | Wikipedia views: Federal Reserve, attention vs. 3-year norm | Jobs and financial security | Attention | normal (+0.2) | +1.7 | 0.3 |
 | News share: prices, inflation, fuel, housing costs, attention vs. 3-year norm | Cost of living | Attention | normal (+0.1) | -0.3 | 1.5 |
@@ -35,6 +34,7 @@ The signals whose moves, times their weights, did most to change the reading. Re
 | News share: political crisis, scandal, shutdown, attention vs. 3-year norm | Political and institutional | Attention | normal (-0.2) | -0.2 | 1.5 |
 | Brent crude oil spot price, 13-week change | Geopolitical | Conditions | normal (+0.6) | -0.7 | 0.4 |
 | News share: disasters, outbreaks, emergencies, attention vs. 3-year norm | Disasters, climate and health | Attention | normal (-0.4) | -0.2 | 1.5 |
+| Wikipedia views: Tornado, attention vs. 3-year norm | Disasters, climate and health | Attention | normal (-0.4) | +0.9 | 0.3 |
 
 ## Most elevated right now
 
