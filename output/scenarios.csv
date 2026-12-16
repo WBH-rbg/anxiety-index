@@ -1,11 +1,11 @@
 scenario,title,headline_before,headline_after,headline_change,band_after,z_change,cost_of_living_change,jobs_financial_change,political_institutional_change,safety_unrest_change,disasters_health_change,geopolitical_change
-gas_up_10pct,Gasoline up 10% this week,23.8,27.4,3.6,Moderate,0.068,2.6,0.0,0.0,0.0,0.0,0.0
+gas_up_10pct,Gasoline up 10% this week,23.8,27.6,3.8,Moderate,0.068,2.6,0.0,0.0,0.0,0.0,0.0
 hot_cpi_print,CPI comes in 0.5 points hotter than last month's level implies,23.8,24.6,0.8,Moderate,0.019,1.0,0.0,0.0,0.0,0.0,0.0
-fed_surprise_hike,"Fed surprise: 2-year yield jumps 50bp, VIX +8, markets coverage doubles",23.8,37.4,13.6,Moderate,0.241,0.0,21.9,0.0,0.0,0.0,0.0
-jobless_claims_spike,Initial jobless claims jump 30% for the week,23.8,48.8,25.0,Moderate,0.434,0.0,29.0,0.0,0.0,0.0,0.0
-major_california_quake,Magnitude 7.0 earthquake near Los Angeles,23.8,41.0,17.2,Moderate,0.313,0.0,0.0,0.0,0.0,22.8,0.0
-gulf_hurricane_landfall,"Major hurricane landfall: 60 counties declared, disaster coverage triples",23.8,50.3,26.5,Elevated,0.461,0.0,0.0,0.0,0.0,29.2,0.0
-war_coverage_doubles,"Geopolitical flare-up: conflict coverage doubles, GPR threats +50%, Brent +15%",23.8,40.1,16.3,Moderate,0.287,0.0,0.0,0.0,0.0,0.0,57.0
-mass_shooting_national,"Mass shooting dominates the week: violence coverage +80%, shooting pageviews x10",23.8,47.8,24.0,Moderate,0.422,0.0,0.0,0.0,82.4,0.0,0.0
-government_shutdown,"Government shutdown begins: political crisis coverage +120%, EPU +60%",23.8,35.2,11.4,Moderate,0.211,0.0,0.0,16.5,0.0,0.0,0.0
-calm_week,Quiet week: coverage of every dimension 25% below current,23.8,19.9,-3.9,Low,-0.074,-0.8,-9.2,-3.0,-4.3,-1.9,-8.1
+fed_surprise_hike,"Fed surprise: 2-year yield jumps 50bp, VIX +8, markets coverage doubles",23.8,37.5,13.7,Moderate,0.241,0.0,21.9,0.0,0.0,0.0,0.0
+jobless_claims_spike,Initial jobless claims jump 30% for the week,23.8,48.6,24.8,Moderate,0.434,0.0,29.0,0.0,0.0,0.0,0.0
+major_california_quake,Magnitude 7.0 earthquake near Los Angeles,23.8,41.6,17.8,Moderate,0.316,0.0,0.0,0.0,0.0,22.9,0.0
+gulf_hurricane_landfall,"Major hurricane landfall: 60 counties declared, disaster coverage triples",23.8,50.6,26.8,Elevated,0.465,0.0,0.0,0.0,0.0,29.2,0.0
+war_coverage_doubles,"Geopolitical flare-up: conflict coverage doubles, GPR threats +50%, Brent +15%",23.8,38.5,14.7,Moderate,0.262,0.0,0.0,0.0,0.0,0.0,58.4
+mass_shooting_national,"Mass shooting dominates the week: violence coverage +80%, shooting pageviews x10",23.8,48.0,24.2,Moderate,0.422,0.0,0.0,0.0,82.4,0.0,0.0
+government_shutdown,"Government shutdown begins: political crisis coverage +120%, EPU +60%",23.8,36.3,12.5,Moderate,0.225,0.0,0.0,16.5,0.0,0.0,0.0
+calm_week,Quiet week: coverage of every dimension 25% below current,23.8,19.9,-3.9,Low,-0.074,-0.8,-9.2,-2.5,-4.3,-2.0,-7.2

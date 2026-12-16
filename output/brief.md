@@ -2,9 +2,9 @@
 
 *Issued 2026-12-16. Data through 2026-12-16.*
 
-## 24 — Moderate, down 6.2 on the week
+## 24 — Moderate, down 7.3 on the week
 
-Down 29 points over four weeks.
+Down 30 points over four weeks.
 
 **So far this week:** 17 (Low), -7.1 against the completed week. Provisional; it will move as the week's data arrive.
 
@@ -14,16 +14,16 @@ Down 29 points over four weeks.
 |---|---|---|---|---|
 | Cost of living | 59 | Elevated | -1 | 64% |
 | Jobs and financial security | 60 | Elevated | +14 | 19% |
-| Political and institutional | 63 | Elevated | +1 | 6% |
-| Disasters, climate and health | 63 | Elevated | -16 | 6% |
-| Geopolitical | 30 | Moderate | -18 | 2% |
+| Political and institutional | 64 | Elevated | -1 | 6% |
+| Disasters, climate and health | 64 | Elevated | -16 | 6% |
+| Geopolitical | 28 | Moderate | -20 | 2% |
 | Public safety and unrest | 11 | Low | -1 | 1% |
 
 The headline follows an attention budget: the hottest dimension counts in full, the next at half, the next at a quarter. Shares are exact. `explanation.md` lists the individual signals behind each move.
 
 ## What a reading like this has meant
 
-- Since 2015, a major corporate backlash episode (national, sustained) followed within two weeks of **28 in 100** weeks that read Moderate, against 21 in 100 after Low weeks.
+- Since 2015, a major corporate backlash episode (national, sustained) followed within two weeks of **27 in 100** weeks that read Moderate, against 21 in 100 after Low weeks.
 - Tense weeks make a company story *less* likely to break through and *angrier* when it does.
 - **Public safety reading is low.** Marketing missteps have historically become the story in quiet weeks like this one; there is less competing news to bury a misjudged campaign.
 
@@ -39,14 +39,14 @@ The headline follows an attention budget: the hottest dimension counts in full, 
 |---|---|---|---|---|---|
 | 1 | 2026-12-19 | 26 (Moderate) | 16–35 | 0% | 98% |
 | 2 | 2026-12-26 | 28 (Moderate) | 13–43 | 1% | 94% |
-| 4 | 2027-01-09 | 31 (Moderate) | 10–53 | 1% | 87% |
+| 4 | 2027-01-09 | 31 (Moderate) | 11–53 | 1% | 87% |
 | 8 | 2027-02-06 | 36 (Moderate) | 6–64 | 3% | 73% |
 
 A small statistical model with a published track record (`forecast.md`); it beats "no change" only modestly at short horizons. Readings far above normal tend to ease; shock-driven anxiety fades faster than cost-of-living and political pressure.
 
 ## If something breaks
 
-- Major hurricane landfall: 60 counties declared, disaster coverage triples: 24 → 50
+- Major hurricane landfall: 60 counties declared, disaster coverage triples: 24 → 51
 - Initial jobless claims jump 30% for the week: 24 → 49
 - Mass shooting dominates the week: violence coverage +80%, shooting pageviews x10: 24 → 48
 
