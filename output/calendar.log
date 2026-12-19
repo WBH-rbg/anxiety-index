@@ -10,7 +10,7 @@
   return d + pd.to_timedelta((5 - d.dt.weekday) % 7, unit="D")
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/google/cloud/bigquery/_pandas_helpers.py:486: FutureWarning: Loading pandas DataFrame into BigQuery will require pandas-gbq package version 0.26.1 or greater in the future. Tried to import pandas-gbq and got: No module named 'pandas_gbq'
   warnings.warn(
-# Look-ahead from the week ending 2026-12-12
+# Look-ahead from the week ending 2026-12-19
 
 Scheduled catalysts and shared cultural events in the next 21 days, with what weeks like them have done to the index historically.
 
@@ -18,7 +18,7 @@ Scheduled catalysts and shared cultural events in the next 21 days, with what we
 
 | Date | Catalyst | Past cases | Headline: two weeks before | In the week | Week after | Dimension usually moved (in the week) |
 |---|---|---|---|---|---|---|
-| | none in window | | | |
+| 2027-01-08 | Jobs report for December 2026 | 142 | -1.2 | +0.4 (other weeks -0.1) | +0.9 | Jobs and financial security +0.8 (lead-in -0.9, after +0.8) |
 
 ## Shared cultural events (possible distraction windows)
 

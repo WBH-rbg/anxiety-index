@@ -1,33 +1,35 @@
-# Anxiety Index brief: week ending 2026-12-12
+# Anxiety Index brief: week ending 2026-12-19
 
-*Issued 2026-12-18. Data through 2026-12-18.*
+*Issued 2026-12-19. Data through 2026-12-19.*
 
-## 24 — Moderate, down 7.6 on the week
+## 15 — Low, down 6.7 on the week
 
-Down 30 points over four weeks.
-
-**So far this week:** 16 (Low), -8.1 against the completed week. Provisional; it will move as the week's data arrive.
+Down 28 points over four weeks.
 
 ## What is driving it
 
 | Dimension | Reading | Band | Change | Share of this week's anxiety |
 |---|---|---|---|---|
-| Cost of living | 59 | Elevated | -1 | 64% |
-| Jobs and financial security | 60 | Elevated | +14 | 19% |
-| Political and institutional | 65 | Elevated | -1 | 6% |
-| Disasters, climate and health | 64 | Elevated | -16 | 6% |
-| Geopolitical | 28 | Moderate | -20 | 2% |
-| Public safety and unrest | 11 | Low | -1 | 1% |
+| Cost of living | 54 | Elevated | -5 | 60% |
+| Political and institutional | 62 | Elevated | -2 | 24% |
+| Jobs and financial security | 40 | Moderate | -7 | 9% |
+| Disasters, climate and health | 48 | Moderate | -17 | 3% |
+| Public safety and unrest | 12 | Low | +1 | 2% |
+| Geopolitical | 5 | Low | -22 | 1% |
 
 The headline follows an attention budget: the hottest dimension counts in full, the next at half, the next at a quarter. Shares are exact. `explanation.md` lists the individual signals behind each move.
 
 ## What a reading like this has meant
 
-- Since 2015, a major corporate backlash episode (national, sustained) followed within two weeks of **27 in 100** weeks that read Moderate, against 21 in 100 after Low weeks.
-- Tense weeks make a company story *less* likely to break through and *angrier* when it does.
+- Since 2015, a major corporate backlash episode (national, sustained) followed within two weeks of **21 in 100** weeks that read Low, against 21 in 100 after Low weeks.
+- Tense weeks make a company story *less* likely to break through and *angrier* when it does. Low news concentration this week means the first effect is weak: stories are landing.
 - **Public safety reading is low.** Marketing missteps have historically become the story in quiet weeks like this one; there is less competing news to bury a misjudged campaign.
 
 ## What's ahead (next three weeks)
+
+| Date | Catalyst | Typical effect in past cases |
+|---|---|---|
+| 2027-01-08 | Jobs report for December 2026 | none to speak of (142 past cases) |
 
 - Avengers: Doomsday opening weekend (2026-12-18 to 2026-12-20), shared-attention scale 1 of 3
 - Christmas Day 2026 (2026-12-25), shared-attention scale 3 of 3
@@ -37,18 +39,18 @@ The headline follows an attention budget: the hottest dimension counts in full, 
 
 | Weeks ahead | Week ending | Expected | 80% range | Chance of High or Severe | Chance below 50 |
 |---|---|---|---|---|---|
-| 1 | 2026-12-19 | 26 (Moderate) | 16–35 | 0% | 98% |
-| 2 | 2026-12-26 | 28 (Moderate) | 13–43 | 1% | 94% |
-| 4 | 2027-01-09 | 31 (Moderate) | 11–53 | 1% | 87% |
-| 8 | 2027-02-06 | 36 (Moderate) | 6–64 | 3% | 73% |
+| 1 | 2026-12-26 | 17 (Low) | 7–26 | 0% | 99% |
+| 2 | 2027-01-02 | 19 (Low) | 4–34 | 0% | 98% |
+| 4 | 2027-01-16 | 22 (Moderate) | 2–45 | 0% | 94% |
+| 8 | 2027-02-13 | 28 (Moderate) | 0–56 | 0% | 83% |
 
 A small statistical model with a published track record (`forecast.md`); it beats "no change" only modestly at short horizons. Readings far above normal tend to ease; shock-driven anxiety fades faster than cost-of-living and political pressure.
 
 ## If something breaks
 
-- Major hurricane landfall: 60 counties declared, disaster coverage triples: 24 → 51
-- Initial jobless claims jump 30% for the week: 24 → 49
-- Mass shooting dominates the week: violence coverage +80%, shooting pageviews x10: 24 → 48
+- Major hurricane landfall: 60 counties declared, disaster coverage triples: 15 → 34
+- Mass shooting dominates the week: violence coverage +80%, shooting pageviews x10: 15 → 31
+- Government shutdown begins: political crisis coverage +120%, EPU +60%: 15 → 28
 
 ---
 

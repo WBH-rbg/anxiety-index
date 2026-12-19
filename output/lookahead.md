@@ -1,4 +1,4 @@
-# Look-ahead from the week ending 2026-12-12
+# Look-ahead from the week ending 2026-12-19
 
 Scheduled catalysts and shared cultural events in the next 21 days, with what weeks like them have done to the index historically.
 
@@ -6,7 +6,7 @@ Scheduled catalysts and shared cultural events in the next 21 days, with what we
 
 | Date | Catalyst | Past cases | Headline: two weeks before | In the week | Week after | Dimension usually moved (in the week) |
 |---|---|---|---|---|---|---|
-| | none in window | | | |
+| 2027-01-08 | Jobs report for December 2026 | 142 | -1.2 | +0.4 (other weeks -0.1) | +0.9 | Jobs and financial security +0.8 (lead-in -0.9, after +0.8) |
 
 ## Shared cultural events (possible distraction windows)
 
