@@ -1,10 +1,12 @@
 # Anxiety Index brief: week ending 2026-12-19
 
-*Issued 2026-12-19. Data through 2026-12-19.*
+*Issued 2026-12-20. Data through 2026-12-20.*
 
-## 15 — Low, down 6.7 on the week
+## 14 — Low, down 7.2 on the week
 
-Down 28 points over four weeks.
+Down 29 points over four weeks.
+
+**So far this week:** 12 (Low), -2.2 against the completed week. Provisional; it will move as the week's data arrive.
 
 ## What is driving it
 
@@ -12,10 +14,10 @@ Down 28 points over four weeks.
 |---|---|---|---|---|
 | Cost of living | 54 | Elevated | -5 | 60% |
 | Political and institutional | 62 | Elevated | -2 | 24% |
-| Jobs and financial security | 40 | Moderate | -7 | 9% |
-| Disasters, climate and health | 48 | Moderate | -17 | 3% |
+| Jobs and financial security | 38 | Moderate | -8 | 9% |
+| Disasters, climate and health | 47 | Moderate | -18 | 3% |
 | Public safety and unrest | 12 | Low | +1 | 2% |
-| Geopolitical | 5 | Low | -22 | 1% |
+| Geopolitical | 6 | Low | -22 | 1% |
 
 The headline follows an attention budget: the hottest dimension counts in full, the next at half, the next at a quarter. Shares are exact. `explanation.md` lists the individual signals behind each move.
 
@@ -39,18 +41,18 @@ The headline follows an attention budget: the hottest dimension counts in full, 
 
 | Weeks ahead | Week ending | Expected | 80% range | Chance of High or Severe | Chance below 50 |
 |---|---|---|---|---|---|
-| 1 | 2026-12-26 | 17 (Low) | 7–26 | 0% | 99% |
-| 2 | 2027-01-02 | 19 (Low) | 4–34 | 0% | 98% |
-| 4 | 2027-01-16 | 22 (Moderate) | 2–45 | 0% | 94% |
-| 8 | 2027-02-13 | 28 (Moderate) | 0–56 | 0% | 83% |
+| 1 | 2026-12-26 | 16 (Low) | 7–26 | 0% | 99% |
+| 2 | 2027-01-02 | 19 (Low) | 3–34 | 0% | 98% |
+| 4 | 2027-01-16 | 22 (Moderate) | 1–44 | 0% | 94% |
+| 8 | 2027-02-13 | 27 (Moderate) | 0–55 | 0% | 84% |
 
 A small statistical model with a published track record (`forecast.md`); it beats "no change" only modestly at short horizons. Readings far above normal tend to ease; shock-driven anxiety fades faster than cost-of-living and political pressure.
 
 ## If something breaks
 
-- Major hurricane landfall: 60 counties declared, disaster coverage triples: 15 → 34
-- Mass shooting dominates the week: violence coverage +80%, shooting pageviews x10: 15 → 31
-- Government shutdown begins: political crisis coverage +120%, EPU +60%: 15 → 28
+- Major hurricane landfall: 60 counties declared, disaster coverage triples: 14 → 34
+- Mass shooting dominates the week: violence coverage +80%, shooting pageviews x10: 14 → 31
+- Government shutdown begins: political crisis coverage +120%, EPU +60%: 14 → 28
 
 ---
 
