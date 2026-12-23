@@ -1,21 +1,21 @@
 # Anxiety Index: week ending 2026-12-19
 
-**23 (Moderate)**, +1.8 vs last week, -18.0 vs four weeks ago. News concentration: 24th percentile (attention is moderately concentrated).
+**25 (Moderate)**, +3.7 vs last week, -15.6 vs four weeks ago. News concentration: 24th percentile (attention is moderately concentrated).
 
-**So far this week** (ending 2026-12-26, data through 2026-12-22): **21 (Moderate)**, -1.5 vs the completed week. Hottest: political and institutional 77, cost of living 50. Moving: disasters, climate and health -12; geopolitical -7. Provisional: daily inputs use the trailing seven days, and the reading will move as the week's data arrive.
+**So far this week** (ending 2026-12-26, data through 2026-12-23): **26 (Moderate)**, +0.2 vs the completed week. Hottest: political and institutional 81, cost of living 50. Moving: disasters, climate and health -14; geopolitical -7. Provisional: daily inputs use the trailing seven days, and the reading will move as the week's data arrive.
 
 ## Dimensions
 
 | Dimension | Reading | Band | Change on the week | Share of this week's anxiety |
 |---|---|---|---|---|
-| Political and institutional | 75 | Elevated | +13 | 51% |
-| Cost of living | 54 | Elevated | -5 | 32% |
-| Jobs and financial security | 38 | Moderate | -8 | 10% |
-| Disasters, climate and health | 47 | Moderate | -18 | 3% |
+| Political and institutional | 77 | Elevated | +13 | 52% |
+| Cost of living | 54 | Elevated | -5 | 33% |
+| Disasters, climate and health | 48 | Moderate | -17 | 7% |
+| Jobs and financial security | 38 | Moderate | -8 | 5% |
 | Geopolitical | 12 | Low | -22 | 2% |
 | Public safety and unrest | 11 | Low | +0 | 1% |
 
-On the week, dimensions moved up on political and institutional (+13); down on geopolitical (-22), disasters, climate and health (-18), jobs and financial security (-8), cost of living (-5). The headline weights the hottest dimension most, so moves in the leading dimensions matter more than moves at the bottom of the table.
+On the week, dimensions moved up on political and institutional (+13); down on geopolitical (-22), disasters, climate and health (-17), jobs and financial security (-8), cost of living (-5). The headline weights the hottest dimension most, so moves in the leading dimensions matter more than moves at the bottom of the table.
 
 ## What changed since last week
 
@@ -24,7 +24,7 @@ The signals whose moves, times their weights, did most to change the reading. Re
 | Measure | Dimension | Lens | Now | Change | Weight |
 |---|---|---|---|---|---|
 | Executive orders published per week, vs. 5-year average | Political and institutional | Conditions | very high (+1.6) | +2.3 | 0.6 |
-| Disaster declaration impulse (declared counties per week), level | Disasters, climate and health | Conditions | high (+1.0) | -0.8 | 1.0 |
+| Disaster declaration impulse (declared counties per week), level | Disasters, climate and health | Conditions | high (+1.1) | -0.8 | 1.0 |
 | News tone: political crisis coverage, vs. 3-year average | Political and institutional | Attention | high (+1.0) | +1.1 | 0.7 |
 | News tone: violence and unrest coverage, vs. 3-year average | Public safety and unrest | Attention | normal (-0.5) | +1.0 | 0.7 |
 | CPI-U: all items, 3-month annualized | Cost of living | Conditions | normal (+0.6) | -1.1 | 0.6 |
@@ -34,7 +34,7 @@ The signals whose moves, times their weights, did most to change the reading. Re
 | CPI-U: food at home (groceries), 12-month change | Cost of living | Conditions | normal (+0.5) | +0.4 | 1.0 |
 | Total nonfarm payroll employment, 3-month annualized | Jobs and financial security | Conditions | high (+1.0) | +0.5 | 0.8 |
 | News share: prices, inflation, fuel, housing costs, attention vs. 3-year norm | Cost of living | Attention | normal (-0.1) | -0.2 | 1.5 |
-| Initial unemployment claims (NSA, sum of states), 12-month change | Jobs and financial security | Conditions | very low (-1.4) | -0.3 | 1.2 |
+| Initial unemployment claims (NSA, sum of states), 12-month change | Jobs and financial security | Conditions | very low (-1.4) | -0.2 | 1.2 |
 
 ## Most elevated right now
 
