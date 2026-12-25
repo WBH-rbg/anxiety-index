@@ -1,8 +1,8 @@
 # Anxiety Index: week ending 2026-12-19
 
-**26 (Moderate)**, +4.1 vs last week, -14.5 vs four weeks ago. News concentration: 24th percentile (attention is moderately concentrated).
+**26 (Moderate)**, +4.0 vs last week, -14.8 vs four weeks ago. News concentration: 24th percentile (attention is moderately concentrated).
 
-**So far this week** (ending 2026-12-26, data through 2026-12-24): **24 (Moderate)**, -2.5 vs the completed week. Hottest: political and institutional 79, cost of living 50. Moving: disasters, climate and health -15; geopolitical -5. Provisional: daily inputs use the trailing seven days, and the reading will move as the week's data arrive.
+**So far this week** (ending 2026-12-26, data through 2026-12-25): **23 (Moderate)**, -3.4 vs the completed week. Hottest: political and institutional 78, cost of living 50. Moving: disasters, climate and health -14; public safety and unrest +6. Provisional: daily inputs use the trailing seven days, and the reading will move as the week's data arrive.
 
 ## Dimensions
 
