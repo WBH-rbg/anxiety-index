@@ -6,26 +6,26 @@
   warnings.warn(
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/google/cloud/bigquery/_pandas_helpers.py:486: FutureWarning: Loading pandas DataFrame into BigQuery will require pandas-gbq package version 0.26.1 or greater in the future. Tried to import pandas-gbq and got: No module named 'pandas_gbq'
   warnings.warn(
-# Outlook from the week ending 2026-12-19
+# Outlook from the week ending 2026-12-26
 
-Current reading: **26 (Moderate)**. The table shows where a small statistical model expects the headline to be, with ranges taken from the model's own historical errors. Treat it as tendency, not prediction: at these horizons the model beats "no change" only modestly (see the track record below), and scheduled catalysts in `lookahead.md` can override any of it.
+Current reading: **19 (Low)**. The table shows where a small statistical model expects the headline to be, with ranges taken from the model's own historical errors. Treat it as tendency, not prediction: at these horizons the model beats "no change" only modestly (see the track record below), and scheduled catalysts in `lookahead.md` can override any of it.
 
 | Weeks ahead | Week ending | Expected | 50% range | 80% range | Chance up 5+ | Chance down 5+ | Chance High or Severe | Chance below 50 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 2026-12-26 | 28 (Moderate) | 24–31 | 18–37 | 24% | 17% | 0% | 97% |
-| 2 | 2027-01-02 | 30 (Moderate) | 22–35 | 15–45 | 40% | 23% | 1% | 94% |
-| 4 | 2027-01-16 | 32 (Moderate) | 22–41 | 12–54 | 52% | 24% | 1% | 87% |
-| 8 | 2027-02-13 | 36 (Moderate) | 22–52 | 7–65 | 62% | 23% | 3% | 71% |
+| 1 | 2027-01-02 | 21 (Moderate) | 16–24 | 11–30 | 25% | 16% | 0% | 99% |
+| 2 | 2027-01-09 | 23 (Moderate) | 16–29 | 8–38 | 43% | 20% | 0% | 96% |
+| 4 | 2027-01-23 | 26 (Moderate) | 16–35 | 5–48 | 56% | 21% | 0% | 93% |
+| 8 | 2027-02-20 | 30 (Moderate) | 16–46 | 0–59 | 65% | 22% | 1% | 81% |
 
 ## Why (four-week horizon)
 
 Expected change in points, by what is driving it:
 
-- Where the reading sits relative to normal, and its recent momentum: **+2.9**
+- Where the reading sits relative to normal, and its recent momentum: **+4.3**
 - How much of it is shock-driven (safety, geopolitics, disasters), which fades faster: **+2.5**
-- How much of it is background pressure (cost of living, jobs, politics), which persists: **+0.3**
+- How much of it is background pressure (cost of living, jobs, politics), which persists: **+0.2**
 
-Largest single factors: public safety and unrest reading (+2.1); the headline level (+1.4); political and institutional reading (+1.4); geopolitical reading (+1.1).
+Largest single factors: public safety and unrest reading (+2.0); the headline level (+1.9); the quarter's move (+1.5); political and institutional reading (+1.2).
 
 ## What has usually happened from here
 
@@ -33,17 +33,17 @@ Weeks since 2010 that showed the same band, and where the headline was afterward
 
 | Band now | Weeks ahead | Weeks | Average then | Average later | Higher by 5+ | Lower by 5+ | High or Severe later | Below 50 later |
 |---|---|---|---|---|---|---|---|---|
-| Low | 2 | 142 | 9.9 | 17.1 | 36% | 13% | 1% | 93% |
-| **Moderate** | 2 | 261 | 35.9 | 37.3 | 38% | 36% | 1% | 78% |
-| Elevated | 2 | 297 | 64.6 | 60.7 | 22% | 42% | 8% | 23% |
-| High | 2 | 146 | 87.6 | 85.7 | 11% | 29% | 82% | 0% |
+| **Low** | 2 | 142 | 9.9 | 17.1 | 36% | 12% | 1% | 93% |
+| Moderate | 2 | 262 | 35.8 | 37.3 | 38% | 36% | 1% | 77% |
+| Elevated | 2 | 297 | 64.6 | 60.7 | 22% | 42% | 8% | 24% |
+| High | 2 | 146 | 87.6 | 85.7 | 12% | 29% | 82% | 0% |
 | Severe | 2 | 38 | 97.7 | 96.0 | 0% | 11% | 100% | 0% |
-| Low | 4 | 142 | 9.9 | 21.7 | 51% | 11% | 0% | 88% |
-| **Moderate** | 4 | 259 | 35.9 | 39.3 | 45% | 36% | 2% | 68% |
-| Elevated | 4 | 297 | 64.6 | 58.2 | 26% | 49% | 14% | 34% |
-| High | 4 | 146 | 87.6 | 83.3 | 15% | 43% | 69% | 1% |
+| **Low** | 4 | 142 | 9.9 | 21.7 | 51% | 11% | 0% | 88% |
+| Moderate | 4 | 260 | 35.9 | 39.4 | 43% | 36% | 2% | 68% |
+| Elevated | 4 | 297 | 64.6 | 58.1 | 25% | 49% | 14% | 34% |
+| High | 4 | 146 | 87.6 | 83.2 | 15% | 43% | 69% | 1% |
 | Severe | 4 | 38 | 97.7 | 93.5 | 0% | 29% | 95% | 0% |
-| Low | 8 | 142 | 9.9 | 31.1 | 67% | 11% | 0% | 75% |
-| **Moderate** | 8 | 258 | 35.9 | 41.1 | 53% | 34% | 4% | 59% |
-| Elevated | 8 | 294 | 64.7 | 55.4 | 30% | 54% | 20% | 43% |
-| High | 8 | 146 | 87.6 | 76.9 | 21% | 54
+| **Low** | 8 | 142 | 9.9 | 31.1 | 67% | 11% | 0% | 75% |
+| Moderate | 8 | 258 | 35.9 | 41.2 | 53% | 35% | 4% | 59% |
+| Elevated | 8 | 295 | 64.6 | 55.2 | 31% | 55% | 20% | 43% |
+| High | 8 | 146 | 87.6 | 76.9 | 21% | 55% | 55% |

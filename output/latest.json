@@ -1,33 +1,10 @@
 {
-  "week": "2026-12-19",
-  "score": 26.3,
-  "band": "Moderate",
-  "news_concentration": 24.2,
-  "change_1w": 4.0,
-  "nowcast": {
-    "week": "2026-12-26",
-    "as_of": "2026-12-25",
-    "score": 22.9,
-    "band": "Moderate",
-    "change_vs_last_week": -3.4,
-    "dimensions": {
-      "cost_of_living": 49.9,
-      "jobs_financial": 33.0,
-      "political_institutional": 77.8,
-      "safety_unrest": 16.7,
-      "disasters_health": 34.0,
-      "geopolitical": 12.2
-    },
-    "shares": {
-      "cost_of_living": 0.321,
-      "jobs_financial": 0.096,
-      "political_institutional": 0.514,
-      "safety_unrest": 0.012,
-      "disasters_health": 0.032,
-      "geopolitical": 0.024
-    },
-    "provisional": true
-  },
+  "week": "2026-12-26",
+  "score": 18.8,
+  "band": "Low",
+  "news_concentration": 8.5,
+  "change_1w": -6.1,
+  "nowcast": null,
   "methodology_version": "0.3",
-  "computed_at": "2026-12-25T18:16:15.989071+00:00"
+  "computed_at": "2026-12-26T17:16:00.276647+00:00"
 }
