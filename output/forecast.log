@@ -12,20 +12,20 @@ Current reading: **19 (Low)**. The table shows where a small statistical model e
 
 | Weeks ahead | Week ending | Expected | 50% range | 80% range | Chance up 5+ | Chance down 5+ | Chance High or Severe | Chance below 50 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 2027-01-02 | 21 (Moderate) | 16–24 | 11–30 | 25% | 16% | 0% | 99% |
-| 2 | 2027-01-09 | 23 (Moderate) | 16–29 | 8–38 | 43% | 20% | 0% | 96% |
-| 4 | 2027-01-23 | 26 (Moderate) | 16–35 | 5–48 | 56% | 21% | 0% | 93% |
-| 8 | 2027-02-20 | 30 (Moderate) | 16–46 | 0–59 | 65% | 22% | 1% | 81% |
+| 1 | 2027-01-02 | 21 (Moderate) | 17–24 | 12–31 | 25% | 16% | 0% | 99% |
+| 2 | 2027-01-09 | 23 (Moderate) | 16–29 | 9–38 | 43% | 20% | 0% | 96% |
+| 4 | 2027-01-23 | 26 (Moderate) | 16–35 | 6–48 | 55% | 22% | 0% | 93% |
+| 8 | 2027-02-20 | 30 (Moderate) | 17–46 | 0–58 | 64% | 22% | 1% | 81% |
 
 ## Why (four-week horizon)
 
 Expected change in points, by what is driving it:
 
 - Where the reading sits relative to normal, and its recent momentum: **+4.3**
-- How much of it is shock-driven (safety, geopolitics, disasters), which fades faster: **+2.5**
-- How much of it is background pressure (cost of living, jobs, politics), which persists: **+0.2**
+- How much of it is shock-driven (safety, geopolitics, disasters), which fades faster: **+2.2**
+- How much of it is background pressure (cost of living, jobs, politics), which persists: **+0.1**
 
-Largest single factors: public safety and unrest reading (+2.0); the headline level (+1.9); the quarter's move (+1.5); political and institutional reading (+1.2).
+Largest single factors: the headline level (+1.9); public safety and unrest reading (+1.8); the quarter's move (+1.5); political and institutional reading (+1.2).
 
 ## What has usually happened from here
 
@@ -33,17 +33,17 @@ Weeks since 2010 that showed the same band, and where the headline was afterward
 
 | Band now | Weeks ahead | Weeks | Average then | Average later | Higher by 5+ | Lower by 5+ | High or Severe later | Below 50 later |
 |---|---|---|---|---|---|---|---|---|
-| **Low** | 2 | 142 | 9.9 | 17.1 | 36% | 12% | 1% | 93% |
-| Moderate | 2 | 262 | 35.8 | 37.3 | 38% | 36% | 1% | 77% |
-| Elevated | 2 | 297 | 64.6 | 60.7 | 22% | 42% | 8% | 24% |
-| High | 2 | 146 | 87.6 | 85.7 | 12% | 29% | 82% | 0% |
-| Severe | 2 | 38 | 97.7 | 96.0 | 0% | 11% | 100% | 0% |
+| **Low** | 2 | 142 | 9.9 | 17.1 | 36% | 13% | 1% | 93% |
+| Moderate | 2 | 262 | 35.8 | 37.3 | 37% | 37% | 1% | 78% |
+| Elevated | 2 | 298 | 64.7 | 60.7 | 22% | 42% | 8% | 23% |
+| High | 2 | 145 | 87.7 | 85.9 | 11% | 29% | 82% | 0% |
+| Severe | 2 | 38 | 97.7 | 96.1 | 0% | 11% | 100% | 0% |
 | **Low** | 4 | 142 | 9.9 | 21.7 | 51% | 11% | 0% | 88% |
-| Moderate | 4 | 260 | 35.9 | 39.4 | 43% | 36% | 2% | 68% |
-| Elevated | 4 | 297 | 64.6 | 58.1 | 25% | 49% | 14% | 34% |
-| High | 4 | 146 | 87.6 | 83.2 | 15% | 43% | 69% | 1% |
+| Moderate | 4 | 260 | 35.9 | 39.3 | 45% | 36% | 2% | 68% |
+| Elevated | 4 | 298 | 64.7 | 58.1 | 26% | 49% | 14% | 34% |
+| High | 4 | 145 | 87.7 | 83.5 | 17% | 43% | 70% | 1% |
 | Severe | 4 | 38 | 97.7 | 93.5 | 0% | 29% | 95% | 0% |
 | **Low** | 8 | 142 | 9.9 | 31.1 | 67% | 11% | 0% | 75% |
-| Moderate | 8 | 258 | 35.9 | 41.2 | 53% | 35% | 4% | 59% |
-| Elevated | 8 | 295 | 64.6 | 55.2 | 31% | 55% | 20% | 43% |
-| High | 8 | 146 | 87.6 | 76.9 | 21% | 55% | 55% |
+| Moderate | 8 | 258 | 35.9 | 41.0 | 53% | 35% | 4% | 59% |
+| Elevated | 8 | 296 | 64.7 | 55.3 | 31% | 55% | 20% | 43% |
+| High | 8 | 145 | 87.7 | 77.2 | 21% | 55% | 56% |
