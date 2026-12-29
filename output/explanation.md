@@ -1,21 +1,21 @@
 # Anxiety Index: week ending 2026-12-26
 
-**18 (Low)**, -7.5 vs last week, -9.7 vs four weeks ago. News concentration: 11th percentile (attention is spread out).
+**19 (Low)**, -6.4 vs last week, -9.0 vs four weeks ago. News concentration: 11th percentile (attention is spread out).
 
-**So far this week** (ending 2027-01-02, data through 2026-12-28): **14 (Low)**, -3.8 vs the completed week. Hottest: political and institutional 70, cost of living 49. Moving: jobs and financial security -9; public safety and unrest -5. Provisional: daily inputs use the trailing seven days, and the reading will move as the week's data arrive.
+**So far this week** (ending 2027-01-02, data through 2026-12-29): **16 (Low)**, -2.5 vs the completed week. Hottest: political and institutional 71, cost of living 49. Moving: geopolitical +26; jobs and financial security -13. Provisional: daily inputs use the trailing seven days, and the reading will move as the week's data arrive.
 
 ## Dimensions
 
 | Dimension | Reading | Band | Change on the week | Share of this week's anxiety |
 |---|---|---|---|---|
-| Political and institutional | 72 | Elevated | -4 | 52% |
-| Cost of living | 51 | Elevated | -3 | 33% |
-| Disasters, climate and health | 40 | Moderate | -10 | 7% |
-| Jobs and financial security | 31 | Moderate | -7 | 5% |
+| Political and institutional | 73 | Elevated | -3 | 51% |
+| Cost of living | 51 | Elevated | -3 | 32% |
+| Jobs and financial security | 34 | Moderate | -8 | 10% |
+| Disasters, climate and health | 40 | Moderate | -9 | 3% |
 | Public safety and unrest | 13 | Low | +2 | 2% |
 | Geopolitical | 8 | Low | +0 | 1% |
 
-On the week, dimensions moved down on disasters, climate and health (-10), jobs and financial security (-7), political and institutional (-4). The headline weights the hottest dimension most, so moves in the leading dimensions matter more than moves at the bottom of the table.
+On the week, dimensions moved down on disasters, climate and health (-9), jobs and financial security (-8), political and institutional (-3). The headline weights the hottest dimension most, so moves in the leading dimensions matter more than moves at the bottom of the table.
 
 ## What changed since last week
 
