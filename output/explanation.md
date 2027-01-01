@@ -1,16 +1,16 @@
 # Anxiety Index: week ending 2026-12-26
 
-**18 (Low)**, -6.1 vs last week, -9.6 vs four weeks ago. News concentration: 11th percentile (attention is spread out).
+**20 (Low)**, -8.0 vs last week, -8.6 vs four weeks ago. News concentration: 11th percentile (attention is spread out).
 
-**So far this week** (ending 2027-01-02, data through 2026-12-31): **16 (Low)**, -2.4 vs the completed week. Hottest: political and institutional 72, geopolitical 54. Moving: geopolitical +48; jobs and financial security -16. Provisional: daily inputs use the trailing seven days, and the reading will move as the week's data arrive.
+**So far this week** (ending 2027-01-02, data through 2027-01-01): **17 (Low)**, -2.8 vs the completed week. Hottest: political and institutional 73, geopolitical 51. Moving: geopolitical +45; jobs and financial security -14. Provisional: daily inputs use the trailing seven days, and the reading will move as the week's data arrive.
 
 ## Dimensions
 
 | Dimension | Reading | Band | Change on the week | Share of this week's anxiety |
 |---|---|---|---|---|
-| Political and institutional | 73 | Elevated | -4 | 51% |
+| Political and institutional | 74 | Elevated | -4 | 51% |
 | Cost of living | 51 | Elevated | -3 | 32% |
-| Jobs and financial security | 34 | Moderate | -8 | 10% |
+| Jobs and financial security | 33 | Moderate | -8 | 10% |
 | Disasters, climate and health | 40 | Moderate | -10 | 3% |
 | Public safety and unrest | 13 | Low | +2 | 2% |
 | Geopolitical | 7 | Low | -0 | 1% |
